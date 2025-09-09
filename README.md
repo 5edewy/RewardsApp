@@ -47,3 +47,34 @@ Redux
 - State: `collected: Record<id, Reward>`
 - Action: `COLLECT_REWARD`
 - Store: `src/store/index.ts` with typed hooks
+
+## Screenshots
+
+> iOS (left) • Android (right)
+
+### 1- Rewards List (original)
+
+<table>
+  <tr>
+    <td><img src="docs/screens/ios/rewardlist_ios.png" width="280"/></td>
+    <td><img src="docs/screens/android/rewardlist_an.png" width="280"/></td>
+  </tr>
+</table>
+
+### 2- Rewards List (Collected)
+
+<table>
+  <tr>
+    <td><img src="docs/screens/ios/rewardcollected_ios.png" width="280"/></td>
+    <td><img src="docs/screens/android/rewardcollected_an.png" width="280"/></td>
+  </tr>
+</table>
+
+### 3- Collected Rewards List
+
+<table>
+  <tr>
+    <td><img src="docs/screens/ios/collectedlist_ios.png" width="280"/></td>
+    <td><img src="docs/screens/android/collectedlist_an.png" width="280"/></td>
+  </tr>
+</table>
