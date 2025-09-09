@@ -56,8 +56,8 @@ Redux
 
 <table>
   <tr>
-    <td><img src="docs/screens/ios/rewardlist_ios.png" width="280"/></td>
-    <td><img src="docs/screens/android/rewardlist_an.png" width="280"/></td>
+    <td><img src="docs/ios/rewardlist_ios.png" width="280"/></td>
+    <td><img src="docs/android/rewardlist_an.png" width="280"/></td>
   </tr>
 </table>
 
@@ -65,8 +65,8 @@ Redux
 
 <table>
   <tr>
-    <td><img src="docs/screens/ios/rewardcollected_ios.png" width="280"/></td>
-    <td><img src="docs/screens/android/rewardcollected_an.png" width="280"/></td>
+    <td><img src="docs/ios/rewardcollected_ios.png" width="280"/></td>
+    <td><img src="docs/android/rewardcollected_an.png" width="280"/></td>
   </tr>
 </table>
 
@@ -74,7 +74,7 @@ Redux
 
 <table>
   <tr>
-    <td><img src="docs/screens/ios/collectedlist_ios.png" width="280"/></td>
-    <td><img src="docs/screens/android/collectedlist_an.png" width="280"/></td>
+    <td><img src="docs/ios/collectedlist_ios.png" width="280"/></td>
+    <td><img src="docs/android/collectedlist_an.png" width="280"/></td>
   </tr>
 </table>
